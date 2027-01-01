@@ -13,3 +13,11 @@ Static web pages, published with GitHub Pages at https://markuswende.github.io/w
 1. Create a folder in kebab-case with an `index.html`.
 2. Link it from the start page.
 3. Push to `main`. GitHub publishes it within a few minutes.
+
+## Contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE)
