@@ -1,0 +1,29 @@
+/* Styles of the start page. Each page folder brings its own. */
+:root {
+  --ground: light-dark(#f6f7f4, #171a18);
+  --ink: light-dark(#1d2420, #e8ece9);
+  --quiet: light-dark(#5b665f, #9ba79f);
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 1.125rem/1.6 system-ui, sans-serif;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 15vh 1.5rem 3rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+.quiet {
+  color: var(--quiet);
+}
